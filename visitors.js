@@ -38,3 +38,20 @@
     else label.title = "Last known total";
   }
 })();
+
+;(() => {
+  const counter = document.querySelector("#home .visitors");
+  const header = document.querySelector("#home header");
+
+  function positionCounter() {
+    const floating = window.scrollY > 48;
+    if (floating === (counter.parentNode === document.body)) return;
+
+    if (floating) document.body.append(counter);
+    else header.after(counter);
+  }
+
+  window.addEventListener("scroll", positionCounter, { passive: true });
+  window.addEventListener("pageshow", positionCounter);
+  positionCounter();
+})();
