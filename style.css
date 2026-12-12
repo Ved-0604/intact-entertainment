@@ -628,3 +628,25 @@ footer {
     gap: 4px;
   }
 }
+
+body > .visitors {
+  position: fixed;
+  right: 16px;
+  bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  z-index: 10;
+  background: #100e0bf5;
+  border: 1px solid #f4d59a66;
+  border-radius: 32px;
+  padding: 9px 15px;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+body > .visitors svg {
+  width: 16px;
+  height: 16px;
+}
+
+footer {
+  padding-bottom: calc(132px + env(safe-area-inset-bottom, 0px));
+}
