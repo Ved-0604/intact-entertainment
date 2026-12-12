@@ -600,3 +600,31 @@ footer {
     bottom: max(14%, 132px);
   }
 }
+
+#home .visitors {
+  position: absolute;
+  z-index: 1;
+  top: 104px;
+  left: 5%;
+  gap: 6px;
+  font-size: 13px;
+  text-shadow: 0 1px 4px black;
+}
+
+#home .visitors svg {
+  width: 16px;
+  height: 16px;
+}
+
+#visitor-count {
+  font-size: 14px;
+  color: var(--gold);
+}
+
+@media (max-width: 760px), (max-height: 740px) {
+  #home .visitors {
+    top: 62px;
+    font-size: 11px;
+    gap: 4px;
+  }
+}
