@@ -1,2 +1,9 @@
 .DS_Store
 __MACOSX/
+._*
+.env
+.env.*
+*.zip
+*.pdf
+.netlify/
+node_modules/
