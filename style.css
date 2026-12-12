@@ -586,3 +586,17 @@ footer {
   color: ivory;
   letter-spacing: 0.06em;
 }
+
+footer {
+  padding-bottom: calc(84px + env(safe-area-inset-bottom));
+}
+
+#home aside {
+  bottom: max(5%, 72px);
+}
+
+@media (max-width: 760px) {
+  #home main {
+    bottom: max(14%, 132px);
+  }
+}
