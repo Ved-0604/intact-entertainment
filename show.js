@@ -75,12 +75,6 @@ q("#details").onclick = () => {
   ig.href = url;
   ig.textContent = "Instagram ↗";
   q("#social").append(ig);
-  if (index < 3)
-    q("#social").append(
-      document
-        .querySelectorAll("article .links a:last-child")
-        [index].cloneNode(true),
-    );
   dialog.showModal();
 };
 q("#close").onclick = () => dialog.close();
