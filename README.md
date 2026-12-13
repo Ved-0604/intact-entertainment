@@ -1,7 +1,6 @@
 # Intact Events & Entertainment
 
-We book live artists and arrange sound and lighting for weddings, concerts and private events. For availability, call **+91 98272 96012** with your event date, city, venue and preferred act.
-
+We book live artists and arrange sound and lighting for weddings, concerts and private events. 
 [Instagram](https://www.instagram.com/intactentertainment/) · [Website by Ved Sharma](https://www.linkedin.com/in/ved-sharma-a52783290/)
 
 ## Artists
