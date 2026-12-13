@@ -39,7 +39,7 @@
   }
 })();
 
-;(() => {
+(() => {
   const counter = document.querySelector("#home .visitors");
   const header = document.querySelector("#home header");
 

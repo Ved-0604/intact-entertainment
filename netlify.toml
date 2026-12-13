@@ -1,5 +1,5 @@
 [build]
-  publish = "."
+  publish = "intact_main_website"
 
 [[headers]]
   for = "/*"
