@@ -1,39 +1,47 @@
 <!doctype html>
 <html lang="en">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width,initial-scale=1"
-  /><meta
-    name="description"
-    content="Explore nine live acts, discover Sufi bands and contact Intact Events &amp; Entertainment for artist bookings, sound and lighting."
-  /><title>Intact Entertainment — Live Sufi Music & Event Production</title>
-  <link rel="stylesheet" href="style.css" />
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore nine live acts, discover Sufi bands and contact Intact Events &amp; Entertainment for artist bookings, sound and lighting."
+    />
+    <title>Intact Entertainment — Live Sufi Music & Event Production</title>
+    <link rel="stylesheet" href="assets/css/site.css" />
+    <link rel="stylesheet" href="assets/css/visitors.css" />
+  </head>
   <body>
     <div id="home">
       <div class="stage">
-        <img src="6-569.webp" alt="Karandeep Singh Mattou" class="on" /><img
-          src="2-40.webp"
+        <img
+          src="assets/images/artists/karandeep-singh-mattou.webp"
+          alt="Karandeep Singh Mattou"
+          class="on"
+        /><img
+          src="assets/images/artists/adhiroha-the-band.webp"
           alt="Adhiroha The Band"
-          class=""
-        /><img src="3-50.webp" alt="Adidev Sufi Band" class="" /><img
-          src="7-387.webp"
-          alt="Shivani"
-          class=""
-        /><img src="4-63.webp" alt="Trilok" class="" /><img
-          src="5-341.webp"
+        /><img
+          src="assets/images/artists/adidev-sufi-band.webp"
+          alt="Adidev Sufi Band"
+        /><img src="assets/images/artists/shivani.webp" alt="Shivani" /><img
+          src="assets/images/artists/trilok.webp"
+          alt="Trilok"
+        /><img
+          src="assets/images/artists/rohan-pathak.webp"
           alt="Rohan Pathak"
-          class=""
-        /><img src="8-109.webp" alt="DVJ Mohit" class="" /><img
-          src="9-119.webp"
+        /><img src="assets/images/artists/dvj-mohit.webp" alt="DVJ Mohit" /><img
+          src="assets/images/artists/malhar.webp"
           alt="Malhar"
-          class=""
-        /><img src="10-133.webp" alt="Mangal Fere" class="" />
+        /><img src="assets/images/artists/mangal-fere.webp" alt="Mangal Fere" />
       </div>
       <canvas aria-hidden="true"></canvas>
       <header>
         <button id="menu" aria-expanded="false"><i></i>Menu</button
         ><a href="#home"
-          ><img src="1-30.webp" alt="Intact Events & Entertainment" /></a
+          ><img
+            src="assets/images/brand/intact-logo.webp"
+            alt="Intact Events & Entertainment" /></a
         ><a href="#contact">Enquire <b>↗</b></a>
       </header>
       <div
@@ -96,12 +104,9 @@
         </div>
         <a href="#artists">Scroll to discover <strong>↓</strong></a>
         <div>
-          <output>01</output><progress max="1" value="0"></progress>09<button
-            id="pause"
-            aria-label="Pause slideshow"
-          >
-            Ⅱ
-          </button>
+          <output>01</output><progress max="1" value="0"></progress
+          ><span id="slide-total">09</span
+          ><button id="pause" aria-label="Pause slideshow">Ⅱ</button>
         </div>
       </aside>
     </div>
@@ -120,8 +125,7 @@
       <article>
         <h3><span>02</span>Adhiroha The Band</h3>
         <div class="links">
-          <a href="https://www.instagram.com/adhirohahtheband">Instagram ↗</a
-          >
+          <a href="https://www.instagram.com/adhirohahtheband">Instagram ↗</a>
         </div>
       </article>
       <article>
@@ -147,7 +151,9 @@
       >
     </section>
     <section id="contact">
-      <img src="1-30.webp" alt="" /><small>Bookings & enquiries</small>
+      <img src="assets/images/brand/intact-logo.webp" alt="" /><small
+        >Bookings & enquiries</small
+      >
       <h2><a href="tel:+919827296012">+91 98272 96012 ↗</a></h2>
       <p>
         Call with your event date, city and preferred artist so we can check
@@ -164,9 +170,10 @@
           >Ved Sharma ↗</a
         >
       </div>
-      
     </footer>
-    <script src="visitors.js"></script>
-    <script src="show.js"></script>
+    <script src="assets/js/artists.js"></script>
+    <script src="assets/js/crest.js"></script>
+    <script src="assets/js/slideshow.js"></script>
+    <script src="assets/js/visitors.js"></script>
   </body>
 </html>

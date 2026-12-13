@@ -1,11 +1,11 @@
 @font-face {
   font-family: C;
-  src: url(roman.ttf);
+  src: url(../fonts/cormorant-garamond-medium.ttf);
 }
 @font-face {
   font-family: C;
   font-style: italic;
-  src: url(italic.ttf);
+  src: url(../fonts/cormorant-garamond-medium-italic.ttf);
 }
 * {
   box-sizing: border-box;
@@ -271,13 +271,13 @@ footer a {
 }
 .portrait {
   height: 43vw;
-  background: url(live.jpg) center 30% / cover;
+  background: url(../images/events/live-performance.jpg) center 30% / cover;
   margin: -3vw 0 7vw;
 }
 #production {
   background:
     linear-gradient(#050a16bb, #0009),
-    url(2aba.webp) center/cover;
+    url(../images/events/stage-lighting.webp) center/cover;
 }
 p {
   font: 20px/1.5 Arial;
@@ -400,7 +400,7 @@ footer {
   background:
     linear-gradient(90deg, #0b0705 4%, #100805ed 32%, #17090533 85%),
     linear-gradient(#0008, transparent 45%, #080502 100%),
-    url(8e53.webp) center/cover;
+    url(../images/events/concert.webp) center/cover;
   z-index: -4;
 }
 .stage {
@@ -518,7 +518,7 @@ dialog p {
   #home:before {
     background:
       linear-gradient(#0b060560, #120a0666 42%, #100907 69%),
-      url(8e53.webp) center top/auto 73% no-repeat;
+      url(../images/events/concert.webp) center top/auto 73% no-repeat;
   }
   .stage {
     mask-image: linear-gradient(black 37%, transparent 60%);
@@ -574,23 +574,6 @@ footer {
   flex-wrap: wrap;
   row-gap: 24px;
 }
-.visitors {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  color: #d2c7b5;
-  font-size: 15px;
-}
-.visitors strong {
-  font: 700 16px monospace;
-  color: ivory;
-  letter-spacing: 0.06em;
-}
-
-footer {
-  padding-bottom: calc(84px + env(safe-area-inset-bottom));
-}
-
 #home aside {
   bottom: max(5%, 72px);
 }
@@ -601,52 +584,10 @@ footer {
   }
 }
 
-#home .visitors {
-  position: absolute;
-  z-index: 1;
-  top: 104px;
-  left: 5%;
-  gap: 6px;
-  font-size: 13px;
-  text-shadow: 0 1px 4px black;
-}
-
-#home .visitors svg {
-  width: 16px;
-  height: 16px;
-}
-
-#visitor-count {
-  font-size: 14px;
-  color: var(--gold);
-}
-
-@media (max-width: 760px), (max-height: 740px) {
-  #home .visitors {
-    top: 62px;
-    font-size: 11px;
-    gap: 4px;
-  }
-}
-
-body > .visitors {
-  position: fixed;
-  right: 16px;
-  bottom: calc(76px + env(safe-area-inset-bottom, 0px));
-  z-index: 10;
-  background: #100e0bf5;
-  border: 1px solid #f4d59a66;
-  border-radius: 32px;
-  padding: 9px 15px;
-  font-size: 13px;
-  pointer-events: none;
-}
-
-body > .visitors svg {
-  width: 16px;
-  height: 16px;
-}
-
 footer {
   padding-bottom: calc(132px + env(safe-area-inset-bottom, 0px));
+}
+
+#slide-total {
+  color: inherit;
 }
